@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Formulario</h1>
+    </header>
+    <main>
+        <form action="">
+            <div>
+            <input type="text" name="" id="nombre" placeholder="Ingrse su nombre" autofocus minlength="1" maxlength="20" required/>
+            </div>
+                  <!--              -->
+            <div>
+                <label for="fecha">Fechas:</label>
+                <input type="date" name="" id="fecha" />
+            </div>
+                  <!--              -->
+            <div>
+                <label for="fechaconhora">Fechas con hora</label>
+                <input type="datetime-local" name="" id="fechaconhora" />
+            </div> 
+                  <!--              -->
+            <div>
+                <label for="contraseña">ingrese contraseña</label>
+                <input type="password" name="" id="contraseña" required/>
+            </div>
+                  <!--              -->
+               <div>
+                <label for="telefono">Telefono</label>
+                <input type="tel" name="" id="telefono" value="123456789" required />
+            </div>
+                  <!--              -->
+               <div>
+                <label for="rango">Rango</label>
+                <input type="range" name="" id="rango" min="10" max="20" step="5"/>
+            </div>
+               <!--              -->
+              <div>
+                <label for="radio">Radio 1</label>
+                <input type="radio" name="opcionradio" id="radio" checked />
+                <label for="radio">Radio 2</label>
+                <input type="radio" name="opcionradio" id="radio" checked>
+            </div>
+               <!--              -->
+               <div>
+                <select name="" id="">
+                    <optgroup label="Mascotas">
+                    <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="perico">Perico</option>
+                    </optgroup>
+                    <optgroup label="no mascotas">
+                     <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="perico">Perico</option>
+                    </optgroup>
+                </select>
+            </div>
+            <!--              -->
+             <div>
+                <input type="list" list="mascotas">
+                <datalist id="mascotas">
+                       <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="perico">Perico</option>
+                </datalist>
+             </div>
+                   <!--              -->
+            <div>
+           <label for="">Mensajes Grandes</label>
+             <textarea name="" id="" cols="30" rows="10"></textarea>
+              </div>
+               <!--              -->
+              <div>
+                <label for="">Color</label>
+                <input type="color" name="" id="">
+              </div>
+               <!--              -->
+              <div>
+                <label for="">Email</label>
+                <input type="email" name="" id="" required>
+              </div>
+               <!--              -->
+              <div>
+                <label for="">Selecionar archivo</label>
+                <input type="file" name="" id="">
+              </div>
+               <!--              -->
+              <div>
+                <label for="">Numer</label>
+                <input type="number" name="" id="">
+              </div>
+               <!--              -->
+            <button>Enviar datos</button>
+            <input type="submit" value="Enviar">
+        </form>
+    </main>
+</body>
+</html>
